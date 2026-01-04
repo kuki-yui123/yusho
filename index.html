@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div class="landing-page" id="landingPage">
+        <div class="landing-container">
+            <div class="heart-animation">💖</div>
+            <h1>For My Angelo Milo Vallesteros Nido</h1>
+            <p class="subtitle">i hope you like it, my love!</p>
+            <div class="love-letter-preview">
+                <p>I have something beautiful to share with you...</p>
+                <p>Our memories, our love, our story ✨</p>
+            </div>
+            <button class="enter-button" id="enterButton">
+                <span>Open My Heart</span>
+                <div class="button-hearts">💕</div>
+            </button>
+        </div>
+        <div class="floating-hearts"></div>
+    </div>
+
+    <!-- Gallery Page -->
+    <div class="gallery-page" id="galleryPage" style="display: none;">
+        <header class="gallery-header">
+            <button class="back-button" onclick="goToLanding()">← Back</button>
+            <h1>Our Beautiful Story</h1>
+        </header>
+
+        <div class="love-letter">
+            <h2>My Dearest Love,</h2>
+            <p>Every picture tells a story of us, every moment captured is a treasure in my heart. Click on each photo to read what it means to me, what you mean to me.</p>
+            <p>You are my everything. I love you more than words could ever express.</p>
+            <p class="signature">Forever yours, ❤️</p>
+        </div>
+
+        <div class="photo-gallery">
+            <div class="photo-item" onclick="showMessage(1)">
+                <div class="photo-container">
+                    <img src="img/photo1.jpg" alt="08-09-22" class="photo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display: none;">
+                        <span>📸</span>
+                        <p>08-09-22</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" onclick="showMessage(2)">
+                <div class="photo-container">
+                    <img src="img/photo2.jpg" alt="You make me happy" class="photo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display: none;">
+                        <span>📸</span>
+                        <p>You make me happy</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" onclick="showMessage(3)">
+                <div class="photo-container">
+                    <img src="img/photo3.jpg" alt="Our bonding Together" class="photo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display: none;">
+                        <span>📸</span>
+                        <p>Our bonding Together</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" onclick="showMessage(4)">
+                <div class="photo-container">
+                    <img src="img/photo4.jpg" alt="Missed Moments" class="photo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display: none;">
+                        <span>📸</span>
+                        <p>Missed Moments</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" onclick="showMessage(5)">
+                <div class="photo-container">
+                    <img src="img/photo5.jpg" alt="My safe place" class="photo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display: none;">
+                        <span>📸</span>
+                        <p>My safe place</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" onclick="showMessage(6)">
+                <div class="photo-container">
+                    <img src="img/photo6.jpg" alt="You & Me Forever" class="photo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display: none;">
+                        <span>📸</span>
+                        <p>You & Me Forever 💖</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" onclick="showMessage(7)">
+                <div class="photo-container">
+                    <img src="img/photo7.jpg" alt="My Heart's Home" class="photo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display: none;">
+                        <span>📸</span>
+                        <p>My Heart's Home</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" onclick="showMessage(8)">
+                <div class="photo-container">
+                    <img src="img/photo8.jpg" alt="Always & Forever" class="photo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display: none;">
+                        <span>📸</span>
+                        <p>Always & Forever</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="anniversary-button-container">
+            <button class="anniversary-button" onclick="goToAnniversary()">
+                <span>Happy 41st Month! 🎉</span>
+                <div class="button-hearts">💕</div>
+            </button>
+        </div>
+    </div>
+
+    <!-- Anniversary Page -->
+    <div class="anniversary-page" id="anniversaryPage" style="display: none;">
+        <header class="anniversary-header">
+            <button class="back-button" onclick="goToGallery()">← Back to Gallery</button>
+            <h1>Our Special Day</h1>
+        </header>
+
+        <div class="anniversary-content">
+            <div class="anniversary-celebration">
+                <div class="celebration-hearts">💖✨💖✨💖</div>
+                <h1 class="anniversary-title">Happy 41 Months!</h1>
+                <div class="celebration-hearts">✨💖✨💖✨</div>
+            </div>
+
+            <div class="anniversary-message">
+                <h2>41 Months of Love & Happiness</h2>
+                <p>Cutie, Gelo, Babe, Baby, love, Mahal ko! 41 months na tayo together. Im so happy to have you</p>
+                
+                <p>Thank you for being my constant, my peace, and my greatest joy. Thank you for loving me through my highs and lows, for making me laugh when I'm sad.</p>
+                
+                <p>Thank you for making me happy palagi, sa pagbili at bigay ng mga gusto ko. Always take care or ur self ha. Ako na bahala kila Haichi, Yusho and Kuki. </p>
+                
+                <p>Kahit na walang communication, i will always choose you. Imissyouuu so much. Mahal kita palagi!</p>
+
+                <p class="anniversary-signature">muaaaaaahhhhhh ❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Message Popup -->
+    <div class="message-popup" id="messagePopup">
+        <div class="popup-content">
+            <button class="close-popup" onclick="closeMessage()">×</button>
+            <div class="popup-heart">💖</div>
+            <h3 id="popupTitle"></h3>
+            <p id="popupMessage"></p>
+        </div>
+        <div class="popup-overlay" onclick="closeMessage()"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

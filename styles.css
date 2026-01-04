@@ -1,0 +1,1267 @@
+/* Mobile-first responsive design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #e8e8e8;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 30%, #0f3460 70%, #1a1a2e 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Landing Page Styles */
+.landing-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 30%, #0f3460 70%, #1a1a2e 100%);
+}
+
+.landing-container {
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+    z-index: 2;
+    position: relative;
+}
+
+.heart-animation {
+    font-size: 4rem;
+    animation: heartbeat 2s ease-in-out infinite;
+    margin-bottom: 30px;
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.landing-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.love-letter-preview {
+    background: rgba(255, 105, 180, 0.15);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 30px 0;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 105, 180, 0.3);
+}
+
+.love-letter-preview p {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.enter-button {
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(255, 20, 147, 0.4);
+    z-index: 10;
+    pointer-events: auto;
+}
+
+.enter-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(255, 20, 147, 0.6);
+}
+
+.button-hearts {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.floating-hearts {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Gallery Page Styles */
+.gallery-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 30%, #0f3460 70%, #1a1a2e 100%);
+}
+
+.gallery-header {
+    background: linear-gradient(135deg, #2d1b69, #ff69b4);
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.back-button {
+    background: rgba(255, 105, 180, 0.3);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: rgba(255, 105, 180, 0.5);
+    transform: translateX(-3px);
+}
+
+.gallery-header h1 {
+    font-size: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.love-letter {
+    background: rgba(30, 30, 60, 0.8);
+    margin: 20px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    border: 1px solid rgba(255, 105, 180, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.love-letter h2 {
+    color: #ff69b4;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.love-letter p {
+    margin-bottom: 15px;
+    color: #e8e8e8;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.signature {
+    font-style: italic;
+    color: #ff69b4;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Base mobile styles (320px and up) */
+@media (max-width: 399px) {
+    .landing-container {
+        padding: 20px 15px;
+    }
+    
+    .landing-container h1 {
+        font-size: 1.8rem;
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+    
+    .heart-animation {
+        font-size: 3rem;
+        margin-bottom: 20px;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+        margin-bottom: 25px;
+    }
+    
+    .love-letter-preview {
+        padding: 20px;
+        margin: 20px 0;
+    }
+    
+    .love-letter-preview p {
+        font-size: 1rem;
+    }
+    
+    .enter-button {
+        padding: 15px 30px;
+        font-size: 1.1rem;
+        width: 90%;
+        max-width: 280px;
+    }
+    
+    .gallery-header {
+        padding: 15px;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .gallery-header h1 {
+        font-size: 1.3rem;
+        order: 1;
+    }
+    
+    .back-button {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+        order: 2;
+        align-self: center;
+    }
+    
+    .photo-gallery {
+        padding: 15px;
+        gap: 10px;
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .love-letter {
+        margin: 15px;
+        padding: 20px;
+    }
+    
+    .love-letter h2 {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+    }
+    
+    .love-letter p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+    
+    .popup-content {
+        padding: 25px 20px;
+        margin: 15px;
+        max-width: 95%;
+    }
+    
+    .popup-content h3 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+    }
+    
+    .popup-content p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+    
+    .anniversary-button-container {
+        padding: 30px 15px;
+    }
+    
+    .anniversary-button {
+        padding: 15px 25px;
+        font-size: 1.1rem;
+        width: 90%;
+        max-width: 280px;
+    }
+    
+    .anniversary-title {
+        font-size: 1.8rem;
+        margin: 20px 0;
+    }
+    
+    .anniversary-message {
+        padding: 20px;
+        margin: 15px;
+    }
+    
+    .anniversary-message h2 {
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+    }
+    
+    .anniversary-message p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+    
+    .celebration-hearts {
+        font-size: 1.5rem;
+        margin: 15px 0;
+    }
+}
+
+/* Photo Gallery */
+.photo-gallery {
+    padding: 40px 20px;
+    background: white;
+}
+
+.photo-gallery h2 {
+    text-align: center;
+    color: #ff6b6b;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.photo-placeholder {
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.photo-placeholder:hover {
+    transform: translateY(-5px);
+}
+
+.photo-placeholder span {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.photo-placeholder p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Messages Section */
+.messages {
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #a8edea, #fed6e3);
+}
+
+.messages h2 {
+    text-align: center;
+    color: #ff6b6b;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.message-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.message-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ff6b6b, #ff8e8e, #ffa8a8);
+}
+
+.message-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.message-card h3 {
+    color: #ff6b6b;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.message-card p {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Reasons Section */
+.reasons {
+    padding: 40px 20px;
+    background: white;
+}
+
+.reasons h2 {
+    text-align: center;
+    color: #ff6b6b;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.reasons-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.reason-item {
+    background: linear-gradient(135deg, #ff9a9e, #fecfef);
+    color: white;
+    padding: 20px;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.reason-item:hover {
+    transform: scale(1.02);
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, #ff6b6b, #ff8e8e);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.heart-row {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.footer p {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.date {
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* Responsive adjustments for larger phones */
+@media (min-width: 400px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .photo-grid {
+        gap: 20px;
+    }
+    
+    .message-card {
+        padding: 30px;
+    }
+}
+/* Photo 
+Gallery */
+.photo-gallery {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.photo-item {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.photo-item:hover {
+    transform: scale(1.05);
+}
+
+.photo-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.photo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+    border: 1px solid rgba(255, 105, 180, 0.2);
+    transition: all 0.3s ease;
+    display: block;
+}
+
+.photo-image:hover {
+    box-shadow: 0 6px 20px rgba(255, 105, 180, 0.5);
+    border: 1px solid rgba(255, 105, 180, 0.4);
+    transform: scale(1.02);
+}
+
+.photo-placeholder {
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, #2d1b69, #ff69b4, #8e44ad);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 105, 180, 0.2);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.photo-placeholder span {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.photo-placeholder p {
+    font-size: 0.9rem;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Message Popup */
+.message-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.popup-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+}
+
+.popup-content {
+    background: linear-gradient(135deg, #1e1e3f, #2d1b69);
+    border-radius: 25px;
+    padding: 40px 30px;
+    text-align: center;
+    position: relative;
+    z-index: 1001;
+    max-width: 90%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    animation: popupSlideIn 0.3s ease-out;
+    border: 1px solid rgba(255, 105, 180, 0.3);
+    color: #e8e8e8;
+}
+
+@keyframes popupSlideIn {
+    0% {
+        transform: scale(0.8) translateY(50px);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    }
+}
+
+.close-popup {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #ff69b4;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.close-popup:hover {
+    background: rgba(255, 105, 180, 0.2);
+    transform: rotate(90deg);
+}
+
+.popup-heart {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: heartbeat 2s ease-in-out infinite;
+}
+
+.popup-content h3 {
+    color: #ff69b4;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.popup-content p {
+    color: #e8e8e8;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Animations */
+@keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.7; transform: scale(1.1); }
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Responsive adjustments for larger phones */
+@media (min-width: 400px) and (max-width: 767px) {
+    .landing-container {
+        padding: 40px 20px;
+    }
+    
+    .landing-container h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+    
+    .heart-animation {
+        font-size: 4rem;
+        margin-bottom: 25px;
+    }
+    
+    .subtitle {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+    }
+    
+    .love-letter-preview {
+        padding: 25px;
+        margin: 25px 0;
+    }
+    
+    .enter-button {
+        padding: 18px 35px;
+        font-size: 1.2rem;
+        max-width: 320px;
+    }
+    
+    .gallery-header {
+        padding: 20px;
+    }
+    
+    .gallery-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .back-button {
+        padding: 10px 18px;
+        font-size: 1rem;
+    }
+    
+    .photo-gallery {
+        gap: 15px;
+        padding: 20px;
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .love-letter {
+        margin: 20px;
+        padding: 30px;
+    }
+    
+    .love-letter h2 {
+        font-size: 1.6rem;
+    }
+    
+    .love-letter p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    .popup-content {
+        padding: 40px 30px;
+        max-width: 90%;
+    }
+    
+    .popup-content h3 {
+        font-size: 1.4rem;
+    }
+    
+    .popup-content p {
+        font-size: 1.05rem;
+    }
+    
+    .anniversary-button-container {
+        padding: 40px 20px;
+    }
+    
+    .anniversary-button {
+        padding: 18px 35px;
+        font-size: 1.2rem;
+        max-width: 320px;
+    }
+    
+    .anniversary-title {
+        font-size: 2.2rem;
+    }
+    
+    .anniversary-message {
+        padding: 30px;
+        margin: 20px;
+    }
+    
+    .anniversary-message h2 {
+        font-size: 1.6rem;
+    }
+    
+    .anniversary-message p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    .celebration-hearts {
+        font-size: 1.8rem;
+    }
+}
+
+/* Tablet styles */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .landing-container {
+        padding: 60px 40px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .landing-container h1 {
+        font-size: 3.2rem;
+    }
+    
+    .heart-animation {
+        font-size: 5rem;
+    }
+    
+    .love-letter-preview {
+        padding: 40px;
+        font-size: 1.2rem;
+    }
+    
+    .enter-button {
+        padding: 25px 50px;
+        font-size: 1.4rem;
+    }
+    
+    .photo-gallery {
+        padding: 40px;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    
+    .love-letter {
+        margin: 40px;
+        padding: 50px;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .popup-content {
+        max-width: 500px;
+        padding: 60px 50px;
+    }
+    
+    .popup-content h3 {
+        font-size: 1.8rem;
+    }
+    
+    .popup-content p {
+        font-size: 1.2rem;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 1025px) {
+    body {
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 30%, #0f3460 50%, #2d1b69 70%, #1a1a2e 100%);
+    }
+    
+    .landing-container {
+        padding: 80px 60px;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    
+    .landing-container h1 {
+        font-size: 4rem;
+    }
+    
+    .heart-animation {
+        font-size: 6rem;
+    }
+    
+    .subtitle {
+        font-size: 1.4rem;
+    }
+    
+    .love-letter-preview {
+        padding: 50px;
+        font-size: 1.3rem;
+        max-width: 600px;
+        margin: 40px auto;
+    }
+    
+    .enter-button {
+        padding: 30px 60px;
+        font-size: 1.5rem;
+        transition: all 0.3s ease;
+    }
+    
+    .enter-button:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(255, 20, 147, 0.6);
+    }
+    
+    .gallery-header {
+        padding: 30px 40px;
+    }
+    
+    .gallery-header h1 {
+        font-size: 2rem;
+    }
+    
+    .back-button {
+        padding: 15px 25px;
+        font-size: 1.1rem;
+    }
+    
+    .back-button:hover {
+        background: rgba(255, 105, 180, 0.5);
+        transform: translateX(-5px);
+    }
+    
+    .love-letter {
+        margin: 60px auto;
+        padding: 60px;
+        max-width: 900px;
+    }
+    
+    .love-letter h2 {
+        font-size: 2.2rem;
+    }
+    
+    .love-letter p {
+        font-size: 1.2rem;
+    }
+    
+    .photo-gallery {
+        padding: 60px;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+    
+    .photo-item:hover {
+        transform: scale(1.08);
+        transition: transform 0.3s ease;
+    }
+    
+    .photo-placeholder {
+        padding: 30px;
+        cursor: pointer;
+    }
+    
+    .photo-placeholder span {
+        font-size: 2.5rem;
+    }
+    
+    .photo-placeholder p {
+        font-size: 1rem;
+    }
+    
+    .popup-content {
+        max-width: 600px;
+        padding: 80px 60px;
+    }
+    
+    .popup-heart {
+        font-size: 4rem;
+    }
+    
+    .popup-content h3 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+    
+    .popup-content p {
+        font-size: 1.3rem;
+        line-height: 1.8;
+    }
+    
+    .close-popup {
+        font-size: 2.5rem;
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* Large desktop styles */
+@media (min-width: 1440px) {
+    .landing-container {
+        max-width: 1000px;
+        padding: 100px 80px;
+    }
+    
+    .landing-container h1 {
+        font-size: 4.5rem;
+    }
+    
+    .heart-animation {
+        font-size: 7rem;
+    }
+    
+    .photo-gallery {
+        max-width: 1200px;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px;
+    }
+    
+    .love-letter {
+        max-width: 1000px;
+        padding: 80px;
+    }
+    
+    .popup-content {
+        max-width: 700px;
+        padding: 100px 80px;
+    }
+}
+
+/* Ultra-wide desktop styles */
+@media (min-width: 1920px) {
+    .landing-container {
+        max-width: 1200px;
+    }
+    
+    .photo-gallery {
+        max-width: 1400px;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+    }
+    
+    .love-letter {
+        max-width: 1200px;
+    }
+}
+
+/* Anniversary Page Styles */
+.anniversary-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 30%, #0f3460 70%, #1a1a2e 100%);
+}
+
+.anniversary-header {
+    background: linear-gradient(135deg, #2d1b69, #ff69b4);
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.anniversary-content {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.anniversary-celebration {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.celebration-hearts {
+    font-size: 2rem;
+    margin: 20px 0;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.anniversary-title {
+    font-size: 3rem;
+    color: #ff69b4;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin: 30px 0;
+    animation: heartbeat 3s ease-in-out infinite;
+}
+
+.anniversary-message {
+    background: rgba(30, 30, 60, 0.8);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255, 105, 180, 0.3);
+    backdrop-filter: blur(10px);
+    color: #e8e8e8;
+    text-align: center;
+}
+
+.anniversary-message h2 {
+    color: #ff69b4;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.anniversary-message p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.anniversary-signature {
+    font-style: italic;
+    color: #ff69b4;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 30px;
+}
+
+/* Responsive adjustments for anniversary page */
+@media (max-width: 767px) {
+    .anniversary-title {
+        font-size: 2.2rem;
+    }
+    
+    .anniversary-message {
+        padding: 30px 25px;
+    }
+    
+    .anniversary-message h2 {
+        font-size: 1.6rem;
+    }
+}
+
+@media (min-width: 768px) {
+    
+    .anniversary-content {
+        padding: 60px 40px;
+    }
+    
+    .anniversary-message {
+        padding: 60px;
+    }
+}
+
+/* Anniversary Button */
+.anniversary-button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+.anniversary-button {
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(255, 20, 147, 0.4);
+}
+
+.anniversary-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(255, 20, 147, 0.6);
+}
+
+.anniversary-button .button-hearts {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+/* Responsive adjustments for anniversary button */
+@media (min-width: 768px) {
+    .anniversary-button {
+        padding: 25px 50px;
+        font-size: 1.3rem;
+    }
+    
+    .anniversary-button-container {
+        padding: 60px 40px;
+    }
+}/* Mob
+ile-specific improvements */
+@media (max-width: 767px) {
+    /* Improve touch targets */
+    .photo-item {
+        min-height: 120px;
+        touch-action: manipulation;
+    }
+    
+    .enter-button,
+    .anniversary-button,
+    .back-button {
+        min-height: 44px;
+        touch-action: manipulation;
+    }
+    
+    /* Better text readability */
+    body {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+    }
+    
+    /* Prevent horizontal scroll */
+    .landing-page,
+    .gallery-page,
+    .anniversary-page {
+        overflow-x: hidden;
+        width: 100%;
+    }
+    
+    /* Optimize animations for mobile */
+    .heart-animation,
+    .celebration-hearts {
+        animation-duration: 2.5s;
+    }
+    
+    /* Better spacing for mobile */
+    .photo-gallery {
+        margin-bottom: 20px;
+    }
+    
+    .anniversary-content {
+        padding: 20px 15px;
+    }
+    
+    /* Mobile-friendly popup */
+    .message-popup {
+        padding: 10px;
+    }
+    
+    .popup-overlay {
+        backdrop-filter: blur(3px);
+    }
+    
+    /* Improve button visibility */
+    .close-popup {
+        top: 10px;
+        right: 15px;
+        font-size: 1.8rem;
+        width: 35px;
+        height: 35px;
+    }
+    
+    /* Better mobile typography */
+    .anniversary-signature {
+        font-size: 1.1rem;
+        margin-top: 25px;
+    }
+}
+
+/* Portrait orientation specific */
+@media (max-width: 767px) and (orientation: portrait) {
+    .photo-gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    
+    .landing-container h1 {
+        max-width: 90%;
+        margin: 0 auto 15px auto;
+    }
+}
+
+/* Landscape orientation on mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+    .landing-container {
+        padding: 20px;
+    }
+    
+    .photo-gallery {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+    
+    .anniversary-title {
+        font-size: 1.8rem;
+    }
+    
+    .heart-animation {
+        font-size: 3rem;
+    }
+}
